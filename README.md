@@ -295,3 +295,4 @@ Welcome to our WeChat group! Feel free to join us for project discussions, devel
 Third-party engines, models, checkpoints, and any assets fetched from external
 libraries keep their own licences. Verify each provider's terms before shipping
 generated content in a product build.
+ funnay autoumatike
